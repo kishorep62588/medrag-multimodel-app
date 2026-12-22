@@ -1,0 +1,28 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+python-dotenv>=1.0
+sqlalchemy>=2.0
+numpy>=1.26
+pillow>=10.0
+opencv-python-headless>=4.9
+scikit-image>=0.22
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+pydicom>=2.4
+
+# LLMs (LangChain) and Gemini
+langchain-core>=1.0
+langchain-google-genai>=4.0
+google-genai>=1.0
+
+# Local models (install the ones you use)
+sentence-transformers>=3.0     # report embeddings + CLIP
+transformers>=4.50             # MedSigLIP
+torch>=2.2
+# open_clip_torch>=2.23        # BiomedCLIP
+# langchain-ollama>=1.0        # LLM_PROVIDER=ollama
+
+# tests
+pytest>=8.0
+httpx>=0.27
